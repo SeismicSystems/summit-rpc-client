@@ -116,5 +116,6 @@ async fn get_latest_height(base_url: &str) -> Result<u64> {
         .text()
         .await
         .context("Failed to read response")?;
+    println!("{response:?}"); 
     response.parse().context("Failed to parse height as u64")
 }

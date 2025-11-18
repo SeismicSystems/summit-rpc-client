@@ -17,7 +17,7 @@ commonware-utils = "0.0.62"
 ssz = { package = "ethereum_ssz", version = "0.9.0" }
 
 # Summit types from GitHub
-summit-types = { git = "https://github.com/SeismicSystems/summit", branch = "m/load-ckpt-cli" }
+summit-types = { git = "https://github.com/SeismicSystems/summit", branch = "m/upgrade-commonware-0.0.63" }
 
 [[bin]]
 name = "summit-rpc-client"
